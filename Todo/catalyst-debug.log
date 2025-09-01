@@ -1,0 +1,53 @@
+[debug] [2025-08-23T06:47:05.208Z] : 
+[debug] [2025-08-23T06:47:05.218Z] : ----------------------------------------------------------------------
+[debug] [2025-08-23T06:47:05.218Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\tulas\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js serve
+[debug] [2025-08-23T06:47:05.219Z] : CLI Version:  1.20.2
+[debug] [2025-08-23T06:47:05.219Z] : Platform:     win32
+[debug] [2025-08-23T06:47:05.219Z] : Node Version: v22.14.0
+[debug] [2025-08-23T06:47:05.220Z] : Time:         Sat Aug 23 2025 12:17:05 GMT+0530 (India Standard Time)
+[debug] [2025-08-23T06:47:05.220Z] : ----------------------------------------------------------------------
+[debug] [2025-08-23T06:47:05.220Z] : 
+[debug] [2025-08-23T06:47:05.695Z] : > authorizing via signed-in user option
+[debug] [2025-08-23T06:47:05.696Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.apigateway.apis.READ","ZohoCatalyst.apigateway.READ","ZohoCatalyst.segments.ALL","ZohoCatalyst.cache.READ","ZohoCatalyst.cache.CREATE","ZohoCatalyst.cache.DELETE","ZohoCatalyst.projects.ALL","ZohoCatalyst.cron.ALL","ZohoCatalyst.zcql.CREATE","ZohoCatalyst.projects.users.READ","ZohoCatalyst.projects.users.CREATE","ZohoCatalyst.projects.users.DELETE","ZohoCatalyst.projects.users.UPDATE","ZohoCatalyst.authentication.CREATE","ZohoCatalyst.email.CREATE","ZohoCatalyst.tables.ALL","ZohoCatalyst.tables.rows.ALL","ZohoCatalyst.tables.columns.ALL","ZohoCatalyst.tables.bulk.CREATE","ZohoCatalyst.tables.bulk.READ","ZohoCatalyst.folders.ALL","ZohoCatalyst.files.CREATE","ZohoCatalyst.files.READ","ZohoCatalyst.files.DELETE","ZohoCatalyst.functions.ALL","ZohoCatalyst.functions.EXECUTE","ZohoCatalyst.eventlistners.ALL","ZohoCatalyst.eventlisteners.produce","ZohoCatalyst.security.rules.Read","ZohoCatalyst.security.rules.Update","ZohoCatalyst.notifications.mobile","ZohoCatalyst.notifications.web","ZohoCatalyst.search.READ","ZohoCatalyst.mlkit.READ","QuickML.deployment.READ","ZohoCatalyst.pdfshot.execute","ZohoCatalyst.dataverse.execute","ZohoCatalyst.circuits.execution.DELETE","ZohoCatalyst.circuits.execution.READ","ZohoCatalyst.circuits.execute","ZohoCatalyst.appsail.Read","ZohoCatalyst.jobpool.READ","ZohoCatalyst.job.ALL","ZohoCatalyst.nosql.READ","ZohoCatalyst.nosql.rows.ALL"]
+[debug] [2025-08-23T06:47:05.714Z] : > refreshing access token <
+[debug] [2025-08-23T06:47:05.715Z] : >>>> HTTP REQUEST : POST https://accounts.zoho.com/oauth/v2/token 
+<request body omitted>
+
+[debug] [2025-08-23T06:47:06.694Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sat, 23 Aug 2025 06:47:07 GMT","content-type":"application/json;charset=UTF-8","content-length":"2393","connection":"keep-alive","cache-control":"no-store","x-content-type-options":"nosniff","pragma":"no-cache","x-frame-options":"SAMEORIGIN","vary":"accept-encoding","content-language":"en-US","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-08-23T06:47:06.703Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.com/baas/v1/project/18962000000011103 
+
+[debug] [2025-08-23T06:47:07.634Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sat, 23 Aug 2025 06:47:08 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-08-23T06:47:07.637Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.com/baas/v1/project/18962000000011103/environment 
+
+[debug] [2025-08-23T06:47:07.954Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sat, 23 Aug 2025 06:47:08 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-08-23T06:47:08.330Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.com/baas/v1/project/18962000000011103/function 
+Query params: {"type":"basicio,event,cron,applogic,integration,browser_logic,job"}
+
+[debug] [2025-08-23T06:47:08.639Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sat, 23 Aug 2025 06:47:09 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2025-08-23T06:47:08.642Z] : unknown eol undefined hence skipping check
+[info] [2025-08-23T06:47:12.712Z] : 
+[info] [2025-08-23T06:47:12.712Z] :  >>>>>>>>>>>>> AdvancedIO <<<<<<<<<<<< 
+[info] [2025-08-23T06:47:12.713Z] : i todo_app_function: http://localhost:3000/server/todo_app_function/
+[info] [2025-08-23T06:47:12.713Z] : 
+[info] [2025-08-23T06:47:12.713Z] : 
+[info] [2025-08-23T06:47:12.713Z] :  >>>>>>>>>>>>> Web Client <<<<<<<<<<<<
+[info] [2025-08-23T06:47:12.713Z] : i client[sampleApp]: http://localhost:3000/app/
+[info] [2025-08-23T06:47:12.713Z] : 
+[info] [2025-08-23T06:48:32.102Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:48:36.356Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:48:51.547Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:48:54.435Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:48:57.141Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:49:00.157Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:49:10.152Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:49:10.162Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:49:22.392Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2025-08-23T06:49:54.787Z] : Change(s) is detected in main.js of the Web-Client.

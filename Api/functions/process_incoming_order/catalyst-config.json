@@ -1,0 +1,11 @@
+{
+	"deployment": {
+		"name": "process_incoming_order",
+		"stack": "node20",
+		"type": "event",
+		"env_variables": {}
+	},
+	"execution": {
+		"main": "index.js"
+	}
+}

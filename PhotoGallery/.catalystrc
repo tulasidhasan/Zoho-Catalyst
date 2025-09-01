@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "18962000000011902",
+      "name": "Photo-gallery",
+      "domain": {
+        "id": "10103802272",
+        "name": "photo-gallery-897486885.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "897486885",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

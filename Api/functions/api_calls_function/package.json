@@ -1,0 +1,9 @@
+{
+	"name": "api_calls_function",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "tulasidhasan57@gmail.com",
+	"dependencies": {
+		"zcatalyst-sdk-node": "latest"
+	}
+}

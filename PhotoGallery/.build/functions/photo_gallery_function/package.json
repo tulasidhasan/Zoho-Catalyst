@@ -1,0 +1,10 @@
+{
+	"name": "photo_gallery_function",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "tulasidhasan57@gmail.com",
+	"dependencies": {
+		"formidable": "^2.1.5",
+		"zcatalyst-sdk-node": "latest"
+	}
+}

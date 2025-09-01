@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "targets": [
+      "todo_app_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}

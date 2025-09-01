@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "targets": [
+      "api_calls_function",
+      "process_incoming_order"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}
